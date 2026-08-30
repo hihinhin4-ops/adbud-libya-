@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260828-05-5fe3063","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/50d846425a1e5082.telemetry_sdk.js" integrity="sha512-Otbex+ztlVbcEGql0rXGd/3E3ee/hqAntg6DeuUEMG6pIPbXGOSvZbFZVzknAXi1tH/itQ+ijEhOTr2aWj6CXg=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أدبود ليبيا | للمقاولات العامة والخدمات</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/b3bf9e8ac58e6ad6.data_sdk.js" integrity="sha512-otc1u9NYq9Ms5Jt//7vmhrrqR5CLPr8Jdgs6741gqniClfLMcfmC+jK/cKuQdhLv6G0esJ/FzaMS9tv0T/vj/Q=="></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#13252f; --navy:#102c3c; --gold:#e6a52d; --paper:#f4f1ea; --muted:#63717a; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:'Cairo', sans-serif; color:var(--ink); background:var(--paper); }
+    .page-shell { width:100%; overflow:hidden; }
+    .industrial-grid {
+      background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+      background-size:34px 34px;
+    }
+    .hero-shade { background:linear-gradient(90deg, rgba(12,30,40,.94) 4%, rgba(12,30,40,.76) 52%, rgba(12,30,40,.32)); }
+    .reveal { animation:rise .72s cubic-bezier(.2,.8,.2,1) both; }
+    .reveal-2 { animation:rise .72s .15s cubic-bezier(.2,.8,.2,1) both; }
+    .reveal-3 { animation:rise .72s .3s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes rise { from { opacity:0; transform:translateY(22px); } to { opacity:1; transform:translateY(0); } }
+    .gold-line { width:56px; height:4px; background:var(--gold); }
+    .project-card img { transition:transform .6s ease; }
+    .project-card:hover img { transform:scale(1.07); }
+    .service-card { border-top:4px solid transparent; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .service-card:hover { transform:translateY(-6px); border-color:var(--gold); box-shadow:0 18px 35px rgba(16,44,60,.13); }
+    .focus-ring:focus-visible { outline:3px solid #f4b942; outline-offset:3px; }
+    .request-item { border-right:4px solid var(--gold); }
+    .view-hidden { display:none !important; }
+    .nav-open { display:flex !important; }
+    @media (max-width:767px) { .nav-links { display:none; } }
+  </style>
+  <script src="/_sdk/a6de989e8af05ea5.resizing_sdk.js" type="text/javascript" integrity="sha512-cceAQMIleYr/3eg7o5WzN46w0HpgI1sxi+5kDUb7CmTjHEpgBtINDxtOpnNeUtujjui8NG0OSDgUMl0/E2lT2A=="></script>
+ </head>
+ <body data-template-id="__page-root" style="background: rgb(244, 241, 234);">
+  <div class="page-shell">
+   <header data-template-id="site-header" class="canva-header sticky top-0 z-40 border-b border-white/10 bg-[#102c3c] text-white shadow-lg" style="background: rgb(16, 44, 60);">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 lg:px-8"><a href="#home" class="flex items-center gap-3 focus-ring rounded-sm" aria-label="العودة للرئيسية"> <span class="flex h-11 w-11 items-center justify-center bg-[#e6a52d] text-[#102c3c]"> <i data-lucide="hard-hat" class="h-6 w-6"></i> </span> <span> <strong data-template-id="brand-name" class="canva-text block text-lg font-extrabold leading-tight" style="color: rgb(255, 255, 255); font-weight: 800; font-style: normal; font-size: 16px;">أدبود ليبيا</strong> <small data-template-id="brand-subtitle" class="canva-text block text-[10px] font-semibold tracking-[.13em] text-[#d5dde0]" style="color: rgb(213, 221, 224); font-weight: 600; font-style: normal; font-size: 16px;">للمقاولات العامة والخدمات</small> </span> </a> <button id="menu-toggle" type="button" class="focus-ring rounded p-2 md:hidden" aria-label="فتح القائمة" aria-expanded="false"> <i data-lucide="menu" class="h-6 w-6"></i> </button>
+     <nav id="main-nav" aria-label="التنقل الرئيسي" class="nav-links absolute right-0 top-full hidden w-full flex-col gap-4 border-t border-white/10 bg-[#102c3c] px-6 py-5 text-sm font-bold md:static md:flex md:w-auto md:flex-row md:items-center md:border-0 md:bg-transparent md:p-0"><a data-template-id="nav-home" class="canva-link focus-ring rounded hover:text-[#e6a52d]" href="#home" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">الرئيسية</a> <a data-template-id="nav-about" class="canva-link focus-ring rounded hover:text-[#e6a52d]" href="#about" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">من نحن</a> <a data-template-id="nav-services" class="canva-link focus-ring rounded hover:text-[#e6a52d]" href="#services" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">خدماتنا</a> <a data-template-id="nav-projects" class="canva-link focus-ring rounded hover:text-[#e6a52d]" href="#projects" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">مشاريعنا</a> <button id="dashboard-button" data-template-id="dashboard-button" class="canva-button focus-ring rounded-sm border border-[#e6a52d] px-4 py-2 font-bold text-[#e6a52d] transition hover:bg-[#e6a52d] hover:text-[#102c3c]" type="button" style="background: rgb(16, 44, 60); color: rgb(230, 165, 45); font-weight: 700; font-style: normal; font-size: 16px;">لوحة التحكم</button>
+     </nav>
+    </div>
+   </header>
+   <main>
+    <section id="public-view">
+     <section id="home" class="relative min-h-[620px] overflow-hidden"><img data-template-id="hero-image" loading="lazy" class="canva-image absolute inset-0 h-full w-full object-cover" src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="Construction workers leveling fresh cement on a sunny day at an outdoor site.">
+      <div class="hero-shade industrial-grid absolute inset-0"></div>
+      <div class="relative mx-auto flex min-h-[620px] max-w-7xl items-center px-5 py-20 lg:px-8">
+       <div class="max-w-3xl text-white">
+        <p data-template-id="hero-eyebrow" class="canva-text reveal mb-5 flex items-center gap-3 text-sm font-bold tracking-[.18em] text-[#f4bd54]" style="color: rgb(244, 189, 84); font-weight: 800; font-style: normal; font-size: 16px;">نبني اليوم ما يدوم للغد</p>
+        <h1 data-template-id="hero-title" class="canva-text reveal-2 mb-6 text-4xl font-black leading-[1.3] md:text-6xl" style="color: rgb(255, 255, 255); font-weight: 900; font-style: normal; font-size: 32px;">هندسة دقيقة. تنفيذٌ يليق بطموح ليبيا.</h1>
+        <p data-template-id="hero-description" class="canva-text reveal-3 max-w-2xl text-lg leading-8 text-[#e6ecee] md:text-xl" style="color: rgb(230, 236, 238); font-weight: 400; font-style: normal; font-size: 16px;">نحوّل الرؤى إلى منشآت متينة وحلول متكاملة، وفق أعلى معايير الجودة والالتزام.</p>
+        <div class="reveal-3 mt-9 flex flex-wrap gap-3"><a data-template-id="hero-cta" class="canva-button focus-ring rounded-sm px-7 py-3.5 font-extrabold transition hover:brightness-110" href="#quote" style="background: rgb(230, 165, 45); color: rgb(16, 44, 60); font-weight: 800; font-style: normal; font-size: 16px;">اطلب عرض سعر</a> <a data-template-id="hero-secondary" class="canva-link focus-ring rounded-sm border border-white/70 px-7 py-3.5 font-bold transition hover:bg-white hover:text-[#102c3c]" href="#projects" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">استكشف مشاريعنا</a>
+        </div>
+       </div>
+      </div>
+     </section>
+     <section id="about" class="bg-[#f4f1ea] py-20">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:px-8">
+       <div class="relative">
+        <div class="absolute -right-3 -top-3 h-full w-full border-4 border-[#e6a52d]"></div><img data-template-id="about-image" loading="lazy" class="canva-image relative h-[390px] w-full object-cover shadow-xl" src="https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Construction workers engaging in tasks at an outdoor building site with safety hats and equipment.">
+        <div data-template-id="experience-badge" class="canva-banner absolute bottom-5 left-5 p-5 text-center shadow-xl" style="background: rgb(230, 165, 45); color: rgb(16, 44, 60);"><strong data-template-id="experience-number" class="canva-text block text-3xl font-black" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 16px;">+15</strong> <span data-template-id="experience-label" class="canva-text text-xs font-bold" style="color: rgb(16, 44, 60); font-weight: 700; font-style: normal; font-size: 16px;">عاماً من الخبرة</span>
+        </div>
+       </div>
+       <div>
+        <p data-template-id="about-eyebrow" class="canva-text mb-3 text-sm font-extrabold tracking-[.15em]" style="color: rgb(179, 120, 16); font-weight: 800; font-style: normal; font-size: 16px;">عن أدبود ليبيا</p>
+        <div class="gold-line mb-5"></div>
+        <h2 data-template-id="about-title" class="canva-text mb-5 text-3xl font-black leading-relaxed md:text-4xl" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 24px;">شريكك الموثوق لإنجاز مشاريعك بثقة.</h2>
+        <p data-template-id="about-description" class="canva-text mb-8 leading-8 text-[#52616a]" style="color: rgb(82, 97, 106); font-weight: 400; font-style: normal; font-size: 16px;">شركة ليبية مشتركة تجمع الخبرة الفنية والإدارة الاحترافية لتنفيذ أعمال المقاولات والخدمات بكفاءة عالية. نؤمن بأن كل مشروع ناجح يبدأ بالاستماع الجيد، وينتهي بتسليم يرقى إلى توقعات عملائنا.</p>
+        <div class="grid grid-cols-2 gap-4">
+         <div data-template-id="stat-one" class="canva-card border border-[#d8d2c4] p-4" style="background: rgb(255, 255, 255);"><strong data-template-id="stat-one-number" class="canva-text block text-2xl font-black" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 16px;">+120</strong> <span data-template-id="stat-one-label" class="canva-text text-sm font-semibold text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 600; font-style: normal; font-size: 16px;">مشروعاً منجزاً</span>
+         </div>
+         <div data-template-id="stat-two" class="canva-card border border-[#d8d2c4] p-4" style="background: rgb(255, 255, 255);"><strong data-template-id="stat-two-number" class="canva-text block text-2xl font-black" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 16px;">100%</strong> <span data-template-id="stat-two-label" class="canva-text text-sm font-semibold text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 600; font-style: normal; font-size: 16px;">التزام بالجودة</span>
+         </div>
+        </div>
+       </div>
+      </div>
+     </section>
+     <section id="services" data-template-id="services-section" class="canva-section bg-[#102c3c] py-20 text-white" style="background: rgb(16, 44, 60);">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+       <div class="mb-11 max-w-2xl">
+        <p data-template-id="services-eyebrow" class="canva-text mb-3 text-sm font-extrabold tracking-[.15em] text-[#f4bd54]" style="color: rgb(244, 189, 84); font-weight: 800; font-style: normal; font-size: 16px;">مجالات خبرتنا</p>
+        <h2 data-template-id="services-title" class="canva-text text-3xl font-black md:text-4xl" style="color: rgb(255, 255, 255); font-weight: 900; font-style: normal; font-size: 24px;">خدمات متكاملة، من الفكرة حتى التسليم.</h2>
+       </div>
+       <div class="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+        <article data-template-id="service-one" class="canva-card service-card bg-white p-6 text-[#13252f]" style="background: rgb(255, 255, 255);"><i data-lucide="building-2" class="mb-5 h-8 w-8 text-[#e6a52d]"></i>
+         <h3 data-template-id="service-one-title" class="canva-text mb-3 text-xl font-extrabold" style="color: rgb(19, 37, 47); font-weight: 800; font-style: normal; font-size: 19px;">المقاولات العامة</h3>
+         <p data-template-id="service-one-text" class="canva-text text-sm leading-7 text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 400; font-style: normal; font-size: 16px;">تنفيذ المباني والمنشآت السكنية والتجارية والصناعية وفق مواصفات دقيقة.</p>
+        </article>
+        <article data-template-id="service-two" class="canva-card service-card bg-white p-6 text-[#13252f]" style="background: rgb(255, 255, 255);"><i data-lucide="route" class="mb-5 h-8 w-8 text-[#e6a52d]"></i>
+         <h3 data-template-id="service-two-title" class="canva-text mb-3 text-xl font-extrabold" style="color: rgb(19, 37, 47); font-weight: 800; font-style: normal; font-size: 19px;">البنية التحتية</h3>
+         <p data-template-id="service-two-text" class="canva-text text-sm leading-7 text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 400; font-style: normal; font-size: 16px;">حلول الطرق والشبكات وأعمال الموقع التي تدعم نمو المدن والمجتمعات.</p>
+        </article>
+        <article data-template-id="service-three" class="canva-card service-card bg-white p-6 text-[#13252f]" style="background: rgb(255, 255, 255);"><i data-lucide="paintbrush" class="mb-5 h-8 w-8 text-[#e6a52d]"></i>
+         <h3 data-template-id="service-three-title" class="canva-text mb-3 text-xl font-extrabold" style="color: rgb(19, 37, 47); font-weight: 800; font-style: normal; font-size: 19px;">التشطيبات</h3>
+         <p data-template-id="service-three-text" class="canva-text text-sm leading-7 text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 400; font-style: normal; font-size: 16px;">تشطيبات داخلية وخارجية تجمع جودة المواد مع دقة التفاصيل الجمالية.</p>
+        </article>
+        <article data-template-id="service-four" class="canva-card service-card bg-white p-6 text-[#13252f]" style="background: rgb(255, 255, 255);"><i data-lucide="wrench" class="mb-5 h-8 w-8 text-[#e6a52d]"></i>
+         <h3 data-template-id="service-four-title" class="canva-text mb-3 text-xl font-extrabold" style="color: rgb(19, 37, 47); font-weight: 800; font-style: normal; font-size: 19px;">الخدمات الفنية</h3>
+         <p data-template-id="service-four-text" class="canva-text text-sm leading-7 text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 400; font-style: normal; font-size: 16px;">صيانة وتجهيزات وحلول تشغيلية مرنة تلبي احتياجات القطاعات المختلفة.</p>
+        </article>
+       </div>
+      </div>
+     </section>
+     <section id="projects" class="bg-white py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+       <div class="mb-11 flex flex-wrap items-end justify-between gap-4">
+        <div>
+         <p data-template-id="projects-eyebrow" class="canva-text mb-3 text-sm font-extrabold tracking-[.15em] text-[#b37810]" style="color: rgb(179, 120, 16); font-weight: 800; font-style: normal; font-size: 16px;">أعمال مختارة</p>
+         <h2 data-template-id="projects-title" class="canva-text text-3xl font-black md:text-4xl" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 24px;">مشاريع تُترجم خبرتنا على أرض الواقع.</h2>
+        </div><span data-template-id="projects-note" class="canva-tag border-r-4 border-[#e6a52d] pr-3 text-sm font-bold text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 700; font-style: normal; font-size: 16px;">الجودة ليست خياراً، بل منهج عمل.</span>
+       </div>
+       <div class="grid gap-6 md:grid-cols-3">
+        <article data-template-id="project-one" class="canva-card project-card overflow-hidden bg-[#102c3c]" style="background: rgb(16, 44, 60);">
+         <div class="h-64 overflow-hidden">
+          <img data-template-id="project-one-image" loading="lazy" class="canva-image h-full w-full object-cover" src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Contemporary luxury home with glass balconies in Poole, UK, showcasing modern architectural design.">
+         </div>
+         <div class="p-5 text-white">
+          <p data-template-id="project-one-type" class="canva-text mb-2 text-xs font-bold text-[#f4bd54]" style="color: rgb(244, 189, 84); font-weight: 700; font-style: normal; font-size: 16px;">مبانٍ تجارية</p>
+          <h3 data-template-id="project-one-title" class="canva-text text-xl font-extrabold" style="color: rgb(255, 255, 255); font-weight: 800; font-style: normal; font-size: 19px;">مجمع الأعمال الحديث</h3>
+         </div>
+        </article>
+        <article data-template-id="project-two" class="canva-card project-card overflow-hidden bg-[#102c3c]" style="background: rgb(16, 44, 60);">
+         <div class="h-64 overflow-hidden">
+          <img data-template-id="project-two-image" loading="lazy" class="canva-image h-full w-full object-cover" src="https://images.pexels.com/photos/2138126/pexels-photo-2138126.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A cityscape featuring high-rise buildings under construction with cranes during sunset.">
+         </div>
+         <div class="p-5 text-white">
+          <p data-template-id="project-two-type" class="canva-text mb-2 text-xs font-bold text-[#f4bd54]" style="color: rgb(244, 189, 84); font-weight: 700; font-style: normal; font-size: 16px;">تطوير عمراني</p>
+          <h3 data-template-id="project-two-title" class="canva-text text-xl font-extrabold" style="color: rgb(255, 255, 255); font-weight: 800; font-style: normal; font-size: 19px;">مشروع التوسع الحضري</h3>
+         </div>
+        </article>
+        <article data-template-id="project-three" class="canva-card project-card overflow-hidden bg-[#102c3c]" style="background: rgb(16, 44, 60);">
+         <div class="h-64 overflow-hidden">
+          <img data-template-id="project-three-image" loading="lazy" class="canva-image h-full w-full object-cover" src="https://images.pexels.com/photos/13041127/pexels-photo-13041127.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A sleek modern concrete house in a lush garden setting, showcasing minimalist architecture.">
+         </div>
+         <div class="p-5 text-white">
+          <p data-template-id="project-three-type" class="canva-text mb-2 text-xs font-bold text-[#f4bd54]" style="color: rgb(244, 189, 84); font-weight: 700; font-style: normal; font-size: 16px;">مساكن خاصة</p>
+          <h3 data-template-id="project-three-title" class="canva-text text-xl font-extrabold" style="color: rgb(255, 255, 255); font-weight: 800; font-style: normal; font-size: 19px;">فلل سكنية عصرية</h3>
+         </div>
+        </article>
+       </div>
+      </div>
+     </section>
+     <section id="quote" data-template-id="quote-section" class="canva-section bg-[#e6a52d] py-20" style="background: rgb(230, 165, 45);">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[.9fr_1.1fr] lg:px-8">
+       <div>
+        <p data-template-id="quote-eyebrow" class="canva-text mb-3 text-sm font-extrabold tracking-[.15em] text-[#563c08]" style="color: rgb(86, 60, 8); font-weight: 800; font-style: normal; font-size: 16px;">لنبدأ مشروعك</p>
+        <h2 data-template-id="quote-title" class="canva-text mb-5 text-3xl font-black leading-relaxed text-[#102c3c] md:text-4xl" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 24px;">هل لديك مشروع في ذهنك؟</h2>
+        <p data-template-id="quote-text" class="canva-text max-w-lg leading-8 text-[#314650]" style="color: rgb(49, 70, 80); font-weight: 400; font-style: normal; font-size: 16px;">شاركنا تفاصيل فكرتك، وسيتولى فريقنا دراسة متطلباتك وتقديم الحل الأنسب لتنفيذها.</p>
+        <div class="mt-8 flex items-center gap-3 text-[#102c3c]">
+         <i data-lucide="phone-call" class="h-6 w-6"></i><span data-template-id="contact-phone" class="canva-text font-black" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 16px;">+218 91 000 0000</span>
+        </div>
+       </div>
+       <form id="quote-form" class="rounded-sm bg-white p-6 shadow-2xl md:p-8">
+        <div class="grid gap-5 md:grid-cols-2">
+         <div>
+          <label data-template-id="client-name-label" class="canva-text mb-2 block text-sm font-bold" for="client-name" style="color: rgb(19, 37, 47); font-weight: 700; font-style: normal; font-size: 16px;">الاسم الكامل</label><input id="client-name" class="focus-ring w-full border border-[#d2d8da] bg-[#fafafa] px-4 py-3" required="" type="text">
+         </div>
+         <div>
+          <label data-template-id="phone-label" class="canva-text mb-2 block text-sm font-bold" for="phone" style="color: rgb(19, 37, 47); font-weight: 700; font-style: normal; font-size: 16px;">رقم الهاتف</label><input id="phone" class="focus-ring w-full border border-[#d2d8da] bg-[#fafafa] px-4 py-3" required="" type="tel">
+         </div>
+         <div>
+          <label data-template-id="title-label" class="canva-text mb-2 block text-sm font-bold" for="request-title" style="color: rgb(19, 37, 47); font-weight: 700; font-style: normal; font-size: 16px;">عنوان المشروع</label><input id="request-title" class="focus-ring w-full border border-[#d2d8da] bg-[#fafafa] px-4 py-3" required="" type="text">
+         </div>
+         <div>
+          <label data-template-id="service-label" class="canva-text mb-2 block text-sm font-bold" for="service-type" style="color: rgb(19, 37, 47); font-weight: 700; font-style: normal; font-size: 16px;">الخدمة المطلوبة</label> <select id="service-type" class="focus-ring w-full border border-[#d2d8da] bg-[#fafafa] px-4 py-3" required=""> <option value="">اختر الخدمة</option><option>مقاولات عامة</option><option>بنية تحتية وطرق</option><option>تشطيبات</option><option>خدمات فنية وصيانة</option> </select>
+         </div>
+        </div>
+        <div class="mt-5">
+         <label data-template-id="budget-label" class="canva-text mb-2 block text-sm font-bold" for="budget" style="color: rgb(19, 37, 47); font-weight: 700; font-style: normal; font-size: 16px;">الميزانية التقديرية (اختياري)</label><input id="budget" class="focus-ring w-full border border-[#d2d8da] bg-[#fafafa] px-4 py-3" type="text">
+        </div><button id="submit-request" data-template-id="submit-request" class="canva-button focus-ring mt-6 w-full py-3.5 font-extrabold transition hover:brightness-110" type="submit" style="background: rgb(16, 44, 60); color: rgb(255, 255, 255); font-weight: 800; font-style: normal; font-size: 16px;">إرسال طلب المشروع</button>
+        <p id="form-message" class="mt-4 hidden text-sm font-bold" aria-live="polite"></p>
+       </form>
+      </div>
+     </section>
+    </section>
+    <section id="dashboard-view" class="view-hidden bg-[#eef1ef] py-12">
+     <div class="mx-auto max-w-7xl px-5 lg:px-8">
+      <div data-template-id="dashboard-banner" class="canva-banner mb-7 flex flex-wrap items-center justify-between gap-5 bg-[#102c3c] p-7 text-white" style="background: rgb(16, 44, 60);">
+       <div>
+        <p data-template-id="dashboard-eyebrow" class="canva-text text-xs font-bold tracking-[.16em] text-[#f4bd54]" style="color: rgb(244, 189, 84); font-weight: 800; font-style: normal; font-size: 16px;">إدارة الطلبات</p>
+        <h2 data-template-id="dashboard-title" class="canva-text mt-2 text-3xl font-black" style="color: rgb(255, 255, 255); font-weight: 900; font-style: normal; font-size: 24px;">لوحة تحكم أدبود ليبيا</h2>
+       </div><button id="back-site-button" data-template-id="back-site-button" class="canva-button focus-ring border border-[#e6a52d] px-5 py-2.5 font-bold text-[#e6a52d] hover:bg-[#e6a52d] hover:text-[#102c3c]" type="button" style="background: rgb(16, 44, 60); color: rgb(230, 165, 45); font-weight: 700; font-style: normal; font-size: 16px;">العودة إلى الموقع</button>
+      </div>
+      <div class="mb-7 grid gap-4 sm:grid-cols-3">
+       <div data-template-id="counter-total-card" class="canva-card bg-white p-5 shadow-sm" style="background: rgb(255, 255, 255);">
+        <span data-template-id="counter-total-label" class="canva-text text-sm font-bold text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 700; font-style: normal; font-size: 16px;">إجمالي الطلبات</span><strong id="total-count" class="mt-2 block text-3xl font-black text-[#102c3c]">0</strong>
+       </div>
+       <div data-template-id="counter-new-card" class="canva-card bg-white p-5 shadow-sm" style="background: rgb(255, 255, 255);">
+        <span data-template-id="counter-new-label" class="canva-text text-sm font-bold text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 700; font-style: normal; font-size: 16px;">طلبات جديدة</span><strong id="new-count" class="mt-2 block text-3xl font-black text-[#b37810]">0</strong>
+       </div>
+       <div data-template-id="counter-done-card" class="canva-card bg-white p-5 shadow-sm" style="background: rgb(255, 255, 255);">
+        <span data-template-id="counter-done-label" class="canva-text text-sm font-bold text-[#63717a]" style="color: rgb(99, 113, 122); font-weight: 700; font-style: normal; font-size: 16px;">طلبات مكتملة</span><strong id="done-count" class="mt-2 block text-3xl font-black text-[#28725f]">0</strong>
+       </div>
+      </div>
+      <section aria-labelledby="requests-heading">
+       <h3 id="requests-heading" data-template-id="requests-heading" class="canva-text mb-5 text-2xl font-black" style="color: rgb(16, 44, 60); font-weight: 900; font-style: normal; font-size: 19px;">طلبات المشاريع الواردة</h3>
+       <p id="dashboard-message" class="mb-4 hidden font-bold" aria-live="polite"></p>
+       <div id="request-list" class="grid gap-4"></div>
+       <div id="empty-requests" data-template-id="empty-requests" class="canva-panel bg-white p-10 text-center text-[#63717a]" style="background: rgb(255, 255, 255); color: rgb(99, 113, 122); font-weight: 600; font-style: normal; font-size: 16px;">لا توجد طلبات مشاريع حتى الآن. ستظهر هنا فور استلامها.</div>
+      </section>
+     </div>
+    </section>
+   </main>
+   <footer data-template-id="site-footer" class="canva-footer bg-[#0b1e28] py-7 text-white" style="background: rgb(11, 30, 40);">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 text-sm lg:px-8"><span data-template-id="footer-brand" class="canva-text font-extrabold" style="color: rgb(255, 255, 255); font-weight: 800; font-style: normal; font-size: 16px;">أدبود ليبيا للمقاولات العامة والخدمات</span> <span data-template-id="footer-copy" class="canva-text text-[#b6c2c7]" style="color: rgb(182, 194, 199); font-weight: 400; font-style: normal; font-size: 16px;">© 2026 جميع الحقوق محفوظة.</span>
+    </div>
+   </footer>
+  </div>
+  <template id="request-template">
+   <article data-template-id="request-card" class="canva-card request-item bg-white p-5 shadow-sm">
+    <div class="flex flex-col justify-between gap-5 md:flex-row md:items-center">
+     <div class="min-w-0">
+      <div class="mb-2 flex flex-wrap items-center gap-2">
+       <h3 class="request-title text-lg font-extrabold text-[#102c3c]"></h3><span class="request-status rounded-full px-3 py-1 text-xs font-bold"></span>
+      </div>
+      <p class="request-meta text-sm leading-7 text-[#63717a]"></p>
+     </div>
+     <div class="flex flex-wrap items-center gap-2"><label class="sr-only" for="status-select">تغيير حالة الطلب</label> <select class="status-select focus-ring border border-[#d2d8da] px-3 py-2 text-sm font-bold"><option>جديد</option><option>قيد المراجعة</option><option>تم التواصل</option><option>مكتمل</option></select> <button data-template-id="delete-request-button" class="canva-button delete-trigger focus-ring border border-red-200 px-3 py-2 text-sm font-bold text-red-700 hover:bg-red-50" type="button"></button>
+      <div class="delete-confirm hidden items-center gap-2"><span data-template-id="delete-confirm-text" class="canva-text text-xs font-bold text-red-700"></span> <button data-template-id="delete-confirm-button" class="canva-button confirm-delete focus-ring bg-red-700 px-3 py-2 text-xs font-bold text-white" type="button"></button> <button data-template-id="delete-cancel-button" class="canva-button cancel-delete focus-ring border border-[#d2d8da] px-3 py-2 text-xs font-bold" type="button"></button>
+      </div>
+     </div>
+    </div>
+   </article>
+  </template>
+  <script src="/_sdk/c6bcadf20ce5820f.editing_sdk.js" integrity="sha512-LVukVCTKnKSxy98w+wCVzDAxVXBG2vy32XblXlmJD9CPFnF2/FVc75CFngl41IdXcX3sVHJc9olw64zrPM/FIA=="></script>
+  <script>
+    let requests = [];
+    let sdkReady = false;
+
+    function setMessage(id, text, good) {
+      const el = document.getElementById(id);
+      el.textContent = text;
+      el.className = 'mt-4 text-sm font-bold';
+      el.style.color = good ? '#28725f' : '#b42318';
+    }
+
+    function statusStyle(status) {
+      if (status === 'مكتمل') return ['#d9f1e9', '#17634f'];
+      if (status === 'تم التواصل') return ['#dcecf5', '#155b77'];
+      if (status === 'قيد المراجعة') return ['#fff0cb', '#875a00'];
+      return ['#fbe2b5', '#8b5100'];
+    }
+
+    function updateCounters() {
+      document.getElementById('total-count').textContent = requests.length;
+      document.getElementById('new-count').textContent = requests.filter(r => r.status === 'جديد').length;
+      document.getElementById('done-count').textContent = requests.filter(r => r.status === 'مكتمل').length;
+      document.getElementById('empty-requests').classList.toggle('hidden', requests.length > 0);
+    }
+
+    function createRequestCard(record) {
+      const fragment = document.getElementById('request-template').content.cloneNode(true);
+      const card = fragment.querySelector('article');
+      card.dataset.recordId = record.__backendId;
+      const title = fragment.querySelector('.request-title');
+      const meta = fragment.querySelector('.request-meta');
+      const status = fragment.querySelector('.request-status');
+      const select = fragment.querySelector('.status-select');
+      title.textContent = record.title || 'طلب مشروع';
+      meta.textContent = `${record.client_name || ''} • ${record.phone || ''} • ${record.service_type || ''}${record.budget ? ' • ' + record.budget : ''}`;
+      status.textContent = record.status || 'جديد';
+      const colors = statusStyle(record.status || 'جديد');
+      status.style.background = colors[0]; status.style.color = colors[1];
+      select.value = record.status || 'جديد';
+      select.id = 'status-' + record.__backendId;
+      fragment.querySelector('label[for="status-select"]').htmlFor = select.id;
+
+      select.addEventListener('change', async () => {
+        const previous = record.status;
+        record.status = select.value;
+        updateRequestCard(card, record);
+        const result = await window.dataSdk.update(record);
+        if (!result.isOk) {
+          record.status = previous;
+          updateRequestCard(card, record);
+          setMessage('dashboard-message', 'تعذر تحديث حالة الطلب. يرجى المحاولة مجدداً.', false);
+        }
+      });
+
+      const trigger = fragment.querySelector('.delete-trigger');
+      const confirmation = fragment.querySelector('.delete-confirm');
+      trigger.addEventListener('click', () => { trigger.classList.add('hidden'); confirmation.classList.remove('hidden'); confirmation.classList.add('flex'); });
+      fragment.querySelector('.cancel-delete').addEventListener('click', () => { confirmation.classList.add('hidden'); confirmation.classList.remove('flex'); trigger.classList.remove('hidden'); });
+      fragment.querySelector('.confirm-delete').addEventListener('click', async () => {
+        const button = fragment.querySelector('.confirm-delete');
+        button.disabled = true;
+        const result = await window.dataSdk.delete(record);
+        button.disabled = false;
+        if (!result.isOk) setMessage('dashboard-message', 'تعذر حذف الطلب. يرجى المحاولة مجدداً.', false);
+      });
+      return card;
+    }
+
+    function updateRequestCard(card, record) {
+      card.querySelector('.request-title').textContent = record.title || 'طلب مشروع';
+      card.querySelector('.request-meta').textContent = `${record.client_name || ''} • ${record.phone || ''} • ${record.service_type || ''}${record.budget ? ' • ' + record.budget : ''}`;
+      const tag = card.querySelector('.request-status');
+      tag.textContent = record.status || 'جديد';
+      const colors = statusStyle(record.status || 'جديد');
+      tag.style.background = colors[0]; tag.style.color = colors[1];
+      card.querySelector('.status-select').value = record.status || 'جديد';
+    }
+
+    function renderRequests(data) {
+      requests = data.slice().sort((a,b) => new Date(b.created_at) - new Date(a.created_at));
+      const list = document.getElementById('request-list');
+      const existing = new Map([...list.children].map(card => [card.dataset.recordId, card]));
+      requests.forEach(record => {
+        const current = existing.get(record.__backendId);
+        if (current) { updateRequestCard(current, record); existing.delete(record.__backendId); }
+        else list.appendChild(createRequestCard(record));
+      });
+      existing.forEach(card => card.remove());
+      updateCounters();
+    }
+
+    const handler = { onDataChanged(data) { renderRequests(data); } };
+
+    document.getElementById('quote-form').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const button = document.getElementById('submit-request');
+      if (!sdkReady) { setMessage('form-message', 'جاري تجهيز خدمة استقبال الطلبات، يرجى المحاولة بعد لحظات.', false); return; }
+      if (requests.length >= 999) { setMessage('form-message', 'تم الوصول للحد الأقصى من الطلبات. يرجى مراجعة لوحة التحكم.', false); return; }
+      button.disabled = true; button.style.opacity = '.65';
+      const result = await window.dataSdk.create({
+        title: document.getElementById('request-title').value.trim(),
+        client_name: document.getElementById('client-name').value.trim(),
+        phone: document.getElementById('phone').value.trim(),
+        service_type: document.getElementById('service-type').value,
+        status: 'جديد',
+        budget: document.getElementById('budget').value.trim(),
+        created_at: new Date().toISOString()
+      });
+      button.disabled = false; button.style.opacity = '1';
+      if (result.isOk) {
+        event.target.reset();
+        setMessage('form-message', 'تم استلام طلبك بنجاح. سيتواصل معك فريق أدبود ليبيا قريباً.', true);
+      } else setMessage('form-message', 'تعذر إرسال الطلب حالياً. يرجى المحاولة مرة أخرى.', false);
+    });
+
+    function showDashboard(show) {
+      document.getElementById('public-view').classList.toggle('view-hidden', show);
+      document.getElementById('dashboard-view').classList.toggle('view-hidden', !show);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    document.getElementById('dashboard-button').addEventListener('click', () => showDashboard(true));
+    document.getElementById('back-site-button').addEventListener('click', () => showDashboard(false));
+    document.getElementById('menu-toggle').addEventListener('click', () => {
+      const nav = document.getElementById('main-nav'), button = document.getElementById('menu-toggle');
+      nav.classList.toggle('nav-open'); button.setAttribute('aria-expanded', nav.classList.contains('nav-open'));
+    });
+    document.querySelectorAll('#main-nav a').forEach(link => link.addEventListener('click', () => document.getElementById('main-nav').classList.remove('nav-open')));
+
+    (async function initialize() {
+      const result = await window.dataSdk.init(handler);
+      if (result.isOk) sdkReady = true;
+      else setMessage('form-message', 'تعذر تهيئة استقبال الطلبات حالياً.', false);
+    })();
+    lucide.createIcons();
+  </script>
+ 
+</body></html>
